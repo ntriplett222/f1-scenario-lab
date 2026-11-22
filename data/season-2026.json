@@ -1,10 +1,10 @@
 {
   "schemaVersion": 3,
   "season": 2026,
-  "updatedAt": "2026-11-20T08:29:48.378069Z",
-  "baselineLabel": "After São Paulo GP",
-  "lastRaceRound": 20,
-  "lastRaceName": "São Paulo GP",
+  "updatedAt": "2026-11-22T13:30:19.992974Z",
+  "baselineLabel": "After Las Vegas GP",
+  "lastRaceRound": 21,
+  "lastRaceName": "Las Vegas GP",
   "lastSessionName": "Race",
   "drivers": [
     {
@@ -12,7 +12,7 @@
       "number": 12,
       "name": "Kimi Antonelli",
       "team": "Mercedes",
-      "points": 390,
+      "points": 402,
       "wins": 9,
       "podiums": 16,
       "active": true
@@ -22,7 +22,7 @@
       "number": 63,
       "name": "George Russell",
       "team": "Mercedes",
-      "points": 262,
+      "points": 264,
       "wins": 3,
       "podiums": 8,
       "active": true
@@ -32,7 +32,7 @@
       "number": 44,
       "name": "Lewis Hamilton",
       "team": "Ferrari",
-      "points": 261,
+      "points": 267,
       "wins": 1,
       "podiums": 7,
       "active": true
@@ -42,9 +42,9 @@
       "number": 1,
       "name": "Lando Norris",
       "team": "McLaren",
-      "points": 246,
+      "points": 264,
       "wins": 3,
-      "podiums": 6,
+      "podiums": 7,
       "active": true
     },
     {
@@ -52,7 +52,7 @@
       "number": 16,
       "name": "Charles Leclerc",
       "team": "Ferrari",
-      "points": 249,
+      "points": 250,
       "wins": 1,
       "podiums": 6,
       "active": true
@@ -62,9 +62,9 @@
       "number": 3,
       "name": "Max Verstappen",
       "team": "Red Bull Racing",
-      "points": 279,
-      "wins": 3,
-      "podiums": 12,
+      "points": 304,
+      "wins": 4,
+      "podiums": 13,
       "active": true
     },
     {
@@ -72,9 +72,9 @@
       "number": 81,
       "name": "Oscar Piastri",
       "team": "McLaren",
-      "points": 152,
+      "points": 167,
       "wins": 0,
-      "podiums": 2,
+      "podiums": 3,
       "active": true
     },
     {
@@ -102,7 +102,7 @@
       "number": 10,
       "name": "Pierre Gasly",
       "team": "Alpine",
-      "points": 42,
+      "points": 52,
       "wins": 0,
       "podiums": 0,
       "active": true
@@ -122,7 +122,7 @@
       "number": 43,
       "name": "Franco Colapinto",
       "team": "Alpine",
-      "points": 27,
+      "points": 35,
       "wins": 0,
       "podiums": 0,
       "active": true
@@ -162,7 +162,7 @@
       "number": 55,
       "name": "Carlos Sainz",
       "team": "Williams",
-      "points": 7,
+      "points": 11,
       "wins": 0,
       "podiums": 0,
       "active": true
@@ -261,27 +261,27 @@
   "constructors": [
     {
       "name": "Mercedes",
-      "points": 652,
+      "points": 666,
       "wins": 12,
       "podiums": 24
     },
     {
       "name": "Ferrari",
-      "points": 510,
+      "points": 517,
       "wins": 2,
       "podiums": 13
     },
     {
       "name": "McLaren",
-      "points": 398,
+      "points": 431,
       "wins": 3,
-      "podiums": 8
+      "podiums": 10
     },
     {
       "name": "Red Bull Racing",
-      "points": 415,
-      "wins": 3,
-      "podiums": 15
+      "points": 440,
+      "wins": 4,
+      "podiums": 16
     },
     {
       "name": "Racing Bulls",
@@ -291,7 +291,7 @@
     },
     {
       "name": "Alpine",
-      "points": 69,
+      "points": 87,
       "wins": 0,
       "podiums": 0
     },
@@ -309,7 +309,7 @@
     },
     {
       "name": "Williams",
-      "points": 12,
+      "points": 16,
       "wins": 0,
       "podiums": 0
     },
@@ -659,10 +659,15 @@
       "name": "Las Vegas GP",
       "place": "Las Vegas",
       "date": "Nov 19–21",
-      "completed": false,
+      "completed": true,
       "sprint": false,
       "sprintCompleted": false,
-      "current": true
+      "current": false,
+      "podium": [
+        "VER",
+        "NOR",
+        "PIA"
+      ]
     },
     {
       "round": 22,
