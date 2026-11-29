@@ -1,10 +1,10 @@
 {
   "schemaVersion": 3,
   "season": 2026,
-  "updatedAt": "2026-11-27T19:55:31.463414Z",
-  "baselineLabel": "After Las Vegas GP",
-  "lastRaceRound": 21,
-  "lastRaceName": "Las Vegas GP",
+  "updatedAt": "2026-11-29T19:00:01.558747Z",
+  "baselineLabel": "After Qatar GP",
+  "lastRaceRound": 22,
+  "lastRaceName": "Qatar GP",
   "lastSessionName": "Race",
   "drivers": [
     {
@@ -12,9 +12,9 @@
       "number": 12,
       "name": "Kimi Antonelli",
       "team": "Mercedes",
-      "points": 402,
-      "wins": 9,
-      "podiums": 16,
+      "points": 427,
+      "wins": 10,
+      "podiums": 17,
       "active": true
     },
     {
@@ -22,9 +22,9 @@
       "number": 63,
       "name": "George Russell",
       "team": "Mercedes",
-      "points": 264,
+      "points": 282,
       "wins": 3,
-      "podiums": 8,
+      "podiums": 9,
       "active": true
     },
     {
@@ -32,7 +32,7 @@
       "number": 44,
       "name": "Lewis Hamilton",
       "team": "Ferrari",
-      "points": 267,
+      "points": 275,
       "wins": 1,
       "podiums": 7,
       "active": true
@@ -42,7 +42,7 @@
       "number": 1,
       "name": "Lando Norris",
       "team": "McLaren",
-      "points": 264,
+      "points": 274,
       "wins": 3,
       "podiums": 7,
       "active": true
@@ -52,7 +52,7 @@
       "number": 16,
       "name": "Charles Leclerc",
       "team": "Ferrari",
-      "points": 250,
+      "points": 256,
       "wins": 1,
       "podiums": 6,
       "active": true
@@ -62,7 +62,7 @@
       "number": 3,
       "name": "Max Verstappen",
       "team": "Red Bull Racing",
-      "points": 304,
+      "points": 316,
       "wins": 4,
       "podiums": 13,
       "active": true
@@ -72,9 +72,9 @@
       "number": 81,
       "name": "Oscar Piastri",
       "team": "McLaren",
-      "points": 167,
+      "points": 182,
       "wins": 0,
-      "podiums": 3,
+      "podiums": 4,
       "active": true
     },
     {
@@ -82,7 +82,7 @@
       "number": 6,
       "name": "Isack Hadjar",
       "team": "Red Bull Racing",
-      "points": 122,
+      "points": 126,
       "wins": 0,
       "podiums": 3,
       "active": true
@@ -92,7 +92,7 @@
       "number": 30,
       "name": "Liam Lawson",
       "team": "Racing Bulls",
-      "points": 89,
+      "points": 91,
       "wins": 0,
       "podiums": 0,
       "active": true
@@ -142,7 +142,7 @@
       "number": 5,
       "name": "Gabriel Bortoleto",
       "team": "Audi",
-      "points": 14,
+      "points": 15,
       "wins": 0,
       "podiums": 0,
       "active": true
@@ -261,31 +261,31 @@
   "constructors": [
     {
       "name": "Mercedes",
-      "points": 666,
-      "wins": 12,
-      "podiums": 24
+      "points": 709,
+      "wins": 13,
+      "podiums": 26
     },
     {
       "name": "Ferrari",
-      "points": 517,
+      "points": 531,
       "wins": 2,
       "podiums": 13
     },
     {
       "name": "McLaren",
-      "points": 431,
+      "points": 456,
       "wins": 3,
-      "podiums": 10
+      "podiums": 11
     },
     {
       "name": "Red Bull Racing",
-      "points": 440,
+      "points": 456,
       "wins": 4,
       "podiums": 16
     },
     {
       "name": "Racing Bulls",
-      "points": 114,
+      "points": 116,
       "wins": 0,
       "podiums": 0
     },
@@ -303,7 +303,7 @@
     },
     {
       "name": "Audi",
-      "points": 28,
+      "points": 29,
       "wins": 0,
       "podiums": 0
     },
@@ -675,10 +675,15 @@
       "name": "Qatar GP",
       "place": "Lusail",
       "date": "Nov 27–29",
-      "completed": false,
+      "completed": true,
       "sprint": false,
       "sprintCompleted": false,
-      "current": true
+      "current": false,
+      "podium": [
+        "ANT",
+        "RUS",
+        "PIA"
+      ]
     },
     {
       "round": 23,
