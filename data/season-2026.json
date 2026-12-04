@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "season": 2026,
-  "updatedAt": "2026-11-29T19:00:01.558747Z",
+  "updatedAt": "2026-12-04T21:58:56.869171Z",
   "baselineLabel": "After Qatar GP",
   "lastRaceRound": 22,
   "lastRaceName": "Qatar GP",
@@ -694,7 +694,7 @@
       "completed": false,
       "sprint": false,
       "sprintCompleted": false,
-      "current": false
+      "current": true
     }
   ]
 }
