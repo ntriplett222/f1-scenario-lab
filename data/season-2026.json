@@ -1,10 +1,10 @@
 {
   "schemaVersion": 3,
   "season": 2026,
-  "updatedAt": "2026-12-04T21:58:56.869171Z",
-  "baselineLabel": "After Qatar GP",
-  "lastRaceRound": 22,
-  "lastRaceName": "Qatar GP",
+  "updatedAt": "2026-12-06T19:14:46.743055Z",
+  "baselineLabel": "After Abu Dhabi GP",
+  "lastRaceRound": 23,
+  "lastRaceName": "Abu Dhabi GP",
   "lastSessionName": "Race",
   "drivers": [
     {
@@ -12,9 +12,9 @@
       "number": 12,
       "name": "Kimi Antonelli",
       "team": "Mercedes",
-      "points": 427,
+      "points": 442,
       "wins": 10,
-      "podiums": 17,
+      "podiums": 18,
       "active": true
     },
     {
@@ -22,7 +22,7 @@
       "number": 63,
       "name": "George Russell",
       "team": "Mercedes",
-      "points": 282,
+      "points": 292,
       "wins": 3,
       "podiums": 9,
       "active": true
@@ -32,7 +32,7 @@
       "number": 44,
       "name": "Lewis Hamilton",
       "team": "Ferrari",
-      "points": 275,
+      "points": 283,
       "wins": 1,
       "podiums": 7,
       "active": true
@@ -42,7 +42,7 @@
       "number": 1,
       "name": "Lando Norris",
       "team": "McLaren",
-      "points": 274,
+      "points": 286,
       "wins": 3,
       "podiums": 7,
       "active": true
@@ -52,7 +52,7 @@
       "number": 16,
       "name": "Charles Leclerc",
       "team": "Ferrari",
-      "points": 256,
+      "points": 262,
       "wins": 1,
       "podiums": 6,
       "active": true
@@ -62,9 +62,9 @@
       "number": 3,
       "name": "Max Verstappen",
       "team": "Red Bull Racing",
-      "points": 316,
-      "wins": 4,
-      "podiums": 13,
+      "points": 341,
+      "wins": 5,
+      "podiums": 14,
       "active": true
     },
     {
@@ -72,9 +72,9 @@
       "number": 81,
       "name": "Oscar Piastri",
       "team": "McLaren",
-      "points": 182,
+      "points": 200,
       "wins": 0,
-      "podiums": 4,
+      "podiums": 5,
       "active": true
     },
     {
@@ -82,7 +82,7 @@
       "number": 6,
       "name": "Isack Hadjar",
       "team": "Red Bull Racing",
-      "points": 126,
+      "points": 130,
       "wins": 0,
       "podiums": 3,
       "active": true
@@ -102,7 +102,7 @@
       "number": 10,
       "name": "Pierre Gasly",
       "team": "Alpine",
-      "points": 52,
+      "points": 54,
       "wins": 0,
       "podiums": 0,
       "active": true
@@ -132,7 +132,7 @@
       "number": 87,
       "name": "Oliver Bearman",
       "team": "Haas F1 Team",
-      "points": 23,
+      "points": 24,
       "wins": 0,
       "podiums": 0,
       "active": true
@@ -261,27 +261,27 @@
   "constructors": [
     {
       "name": "Mercedes",
-      "points": 709,
+      "points": 734,
       "wins": 13,
-      "podiums": 26
+      "podiums": 27
     },
     {
       "name": "Ferrari",
-      "points": 531,
+      "points": 545,
       "wins": 2,
       "podiums": 13
     },
     {
       "name": "McLaren",
-      "points": 456,
+      "points": 486,
       "wins": 3,
-      "podiums": 11
+      "podiums": 12
     },
     {
       "name": "Red Bull Racing",
-      "points": 456,
-      "wins": 4,
-      "podiums": 16
+      "points": 485,
+      "wins": 5,
+      "podiums": 17
     },
     {
       "name": "Racing Bulls",
@@ -291,13 +291,13 @@
     },
     {
       "name": "Alpine",
-      "points": 87,
+      "points": 89,
       "wins": 0,
       "podiums": 0
     },
     {
       "name": "Haas F1 Team",
-      "points": 31,
+      "points": 32,
       "wins": 0,
       "podiums": 0
     },
@@ -691,10 +691,15 @@
       "name": "Abu Dhabi GP",
       "place": "Yas Marina",
       "date": "Dec 4–6",
-      "completed": false,
+      "completed": true,
       "sprint": false,
       "sprintCompleted": false,
-      "current": true
+      "current": false,
+      "podium": [
+        "VER",
+        "PIA",
+        "ANT"
+      ]
     }
   ]
 }
