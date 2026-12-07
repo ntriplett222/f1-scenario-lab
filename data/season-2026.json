@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "season": 2026,
-  "updatedAt": "2026-12-06T19:14:46.743055Z",
+  "updatedAt": "2026-12-07T19:08:50.717407Z",
   "baselineLabel": "After Abu Dhabi GP",
   "lastRaceRound": 23,
   "lastRaceName": "Abu Dhabi GP",
@@ -22,7 +22,7 @@
       "number": 63,
       "name": "George Russell",
       "team": "Mercedes",
-      "points": 292,
+      "points": 294,
       "wins": 3,
       "podiums": 9,
       "active": true
@@ -42,7 +42,7 @@
       "number": 1,
       "name": "Lando Norris",
       "team": "McLaren",
-      "points": 286,
+      "points": 284,
       "wins": 3,
       "podiums": 7,
       "active": true
@@ -261,7 +261,7 @@
   "constructors": [
     {
       "name": "Mercedes",
-      "points": 734,
+      "points": 736,
       "wins": 13,
       "podiums": 27
     },
@@ -273,7 +273,7 @@
     },
     {
       "name": "McLaren",
-      "points": 486,
+      "points": 484,
       "wins": 3,
       "podiums": 12
     },
